@@ -100,7 +100,7 @@
 <div align="center">
 
 <!--QUOTE:START-->
-> “Jupiter teaches that knowledge only grows when it is shared.” 🪐
+> “The best way to learn is to teach.” — Frank Oppenheimer
 <!--QUOTE:END-->
 
 </div>
@@ -146,7 +146,7 @@
 <sub>Students and collaborators are always welcome to reach out. 🏹</sub>
 
 <!--UPDATED:START-->
-<sub>🔄 Auto-updated by GitHub Actions · 08 Dec 2026, 02:18 PM PKT</sub>
+<sub>🔄 Auto-updated by GitHub Actions · 09 Dec 2026, 03:54 AM PKT</sub>
 <!--UPDATED:END-->
 
 <img src="https://komarev.com/ghpvc/?username=Hamnakhan123&style=flat-square&color=FF6B1A&label=visitors" alt="Visitors"/>
